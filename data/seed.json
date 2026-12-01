@@ -1,0 +1,244 @@
+{
+ "v": 1,
+ "settings": {
+  "storeName": "Velum",
+  "whatsapp": "3415418559",
+  "payInfo": "Alis si hces transferencia tenes 20%de desc",
+  "payLink": ""
+ },
+ "pickup": {
+  "enabled": true,
+  "address": "Mitre 857"
+ },
+ "zones": [
+  {
+   "name": "Funes",
+   "cost": 5000
+  },
+  {
+   "name": "Roldan",
+   "cost": 6000
+  },
+  {
+   "name": "Rosaroo",
+   "cost": 5000
+  }
+ ],
+ "products": [
+  {
+   "id": "c1",
+   "cat": "collares",
+   "type": "solitario",
+   "chain": "cable",
+   "name": "Solitario Luna",
+   "price": 32900,
+   "desc": "Una piedra central con engarce de garras. Clásico para todos los días.",
+   "img": "",
+   "off": 20
+  },
+  {
+   "id": "c2",
+   "cat": "collares",
+   "type": "corazon",
+   "chain": "fine",
+   "name": "Corazón Aurora",
+   "price": 36900,
+   "desc": "Piedra en forma de corazón sobre cadena fina.",
+   "img": ""
+  },
+  {
+   "id": "c3",
+   "cat": "collares",
+   "type": "gota",
+   "chain": "ball",
+   "name": "Gota Rocío",
+   "price": 34900,
+   "desc": "Piedra en gota con cadena de bolitas.",
+   "img": "",
+   "off": 20
+  },
+  {
+   "id": "c4",
+   "cat": "collares",
+   "type": "barra",
+   "chain": "cable",
+   "name": "Barra Alba",
+   "price": 29900,
+   "desc": "Barra horizontal con cinco piedras pequeñas.",
+   "img": ""
+  },
+  {
+   "id": "c5",
+   "cat": "collares",
+   "type": "trio",
+   "chain": "fine",
+   "name": "Trío Estela",
+   "price": 41900,
+   "desc": "Tres piedras en línea, una central más grande.",
+   "img": ""
+  },
+  {
+   "id": "p1",
+   "cat": "pulseras",
+   "type": "tennis",
+   "name": "Riviera Clásica",
+   "price": 52900,
+   "desc": "Fila continua de piedras redondas del mismo tamaño.",
+   "img": "",
+   "off": 20
+  },
+  {
+   "id": "p2",
+   "cat": "pulseras",
+   "type": "riviera",
+   "name": "Riviera Degradé",
+   "price": 58900,
+   "desc": "Piedras que crecen hacia el centro de la muñeca.",
+   "img": ""
+  },
+  {
+   "id": "p3",
+   "cat": "pulseras",
+   "type": "cadena",
+   "name": "Cadena Corazón",
+   "price": 31900,
+   "desc": "Cadena delicada con un corazón de piedra al frente.",
+   "img": ""
+  },
+  {
+   "id": "p4",
+   "cat": "pulseras",
+   "type": "brazalete",
+   "name": "Brazalete Luna",
+   "price": 46900,
+   "desc": "Brazalete liso con un tramo de brillos al frente.",
+   "img": ""
+  },
+  {
+   "id": "p5",
+   "cat": "pulseras",
+   "type": "baguette",
+   "name": "Baguette Nova",
+   "price": 54900,
+   "desc": "Piedras rectangulares en fila, de estilo geométrico.",
+   "img": ""
+  },
+  {
+   "id": "p6",
+   "cat": "pulseras",
+   "type": "perlas",
+   "name": "Perlas Marea",
+   "price": 39900,
+   "desc": "Perlas lisas en hilo plateado.",
+   "img": ""
+  },
+  {
+   "id": "r1",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Espiral",
+   "price": 29900,
+   "desc": "Cuatro aros con esferas pulidas, en forma de espiral.",
+   "img": "/assets/products/r1.webp",
+   "cut": true,
+   "ar": 1.1145510835913313
+  },
+  {
+   "id": "r2",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Corazón",
+   "price": 29900,
+   "desc": "Corazón liso y pulido, con mucho volumen.",
+   "img": "/assets/products/r2.webp",
+   "cut": true,
+   "ar": 0.673,
+   "off": 20
+  },
+  {
+   "id": "r3",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Geométrico",
+   "price": 29900,
+   "desc": "Triple banda con un detalle geométrico al frente.",
+   "img": "/assets/products/r3.webp",
+   "cut": true,
+   "ar": 0.71
+  },
+  {
+   "id": "r4",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Mariposa",
+   "price": 29900,
+   "desc": "Diseño calado y abierto, con aire de mariposa.",
+   "img": "/assets/products/r4.webp",
+   "cut": true,
+   "ar": 0.927
+  },
+  {
+   "id": "r5",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Cruz",
+   "price": 29900,
+   "desc": "Banda acanalada con dos tiras que se cruzan.",
+   "img": "/assets/products/r5.webp",
+   "cut": true,
+   "ar": 0.667,
+   "off": 20
+  },
+  {
+   "id": "r6",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Hojas",
+   "price": 29900,
+   "desc": "Ramita de hojas calada que envuelve el dedo.",
+   "img": "/assets/products/r6.webp",
+   "cut": true,
+   "ar": 1.096
+  },
+  {
+   "id": "r7",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Estrella de Mar",
+   "price": 29900,
+   "desc": "Banda calada con una estrella de mar en relieve.",
+   "img": "/assets/products/r7.webp",
+   "cut": true,
+   "ar": 0.881
+  },
+  {
+   "id": "r8",
+   "cat": "anillos",
+   "type": "banda",
+   "name": "Anillo Hojas II",
+   "price": 29900,
+   "desc": "Ramita de hojas calada, segunda foto del modelo.",
+   "img": "/assets/products/r8.webp",
+   "cut": true,
+   "ar": 1.106
+  },
+  {
+   "id": "r9",
+   "cat": "collares",
+   "type": "solitario",
+   "chain": "cable",
+   "name": "Collar Cereza",
+   "price": 50999,
+   "desc": "Collar de plata con dije de cerezas: corazones de circonia y hojas con micro pavé.",
+   "img": "/assets/products/r9.webp",
+   "cut": true,
+   "ar": 1.1450381679389312,
+   "bail": [
+    0.49968533668974197,
+    0.7971204810852387
+   ],
+   "try": "/assets/products/r9-try.webp",
+   "off": 20
+  }
+ ]
+}
